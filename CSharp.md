@@ -14,7 +14,8 @@
        obiectului);
      *3.metode (implementeaza functionalitatea obiectului);
      *4.evenimente  (semnaleaza momentul cand anumite actiuni au fost efectuate)
-Static - reprez o metoda ce nu are nevoie de instantiere.Ptr a instantia o metoda noua se foloseste cuvantul NEW.
+> Static - reprez o metoda ce nu are nevoie de instantiere.Ptr a instantia o metoda noua se foloseste cuvantul NEW.
+
 `Tipuri de CLASE:`
  * enum
  * interface
