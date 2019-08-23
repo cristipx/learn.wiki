@@ -1,6 +1,6 @@
 Welcome to C#
 
-/*Tipuri de date uzuale:
+`Tipuri de date uzuale:`
  * int - defineste numere intregi (-2147483648/ 2147483648)
  * byte - defineste nr intregi (0-255)
  * float - defineste 7 cifre(32 biti) 
@@ -15,12 +15,11 @@ Welcome to C#
      *2.proprietati (reprez un tip special de construct de programare care ne ajuta sa manipulam si sa setam prop obiectului);
      *3.metode      (implementeaza functionalitatea obiectului);
      *4.evenimente  (semnaleaza momentul cand anumite actiuni au fost efectuate)
- */
+
 /* Tipuri de CLASE:
  * enum
  * interface
  * struct
- * 
  */
 
 /*CuvinteUzuale
