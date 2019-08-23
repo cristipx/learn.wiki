@@ -1,4 +1,4 @@
-## # `Welcome to C#`
+## `Welcome to C#`
 
 `Tipuri de date uzuale:`
  * int - defineste numere intregi (-2147483648/ 2147483648)
