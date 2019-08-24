@@ -30,4 +30,3 @@
 `Void `- traduce compilatorului ca aceasta este o metoda.
 
 `Functiile `introdeauna trebuie sa returneze un rezultat. Cand functia are un tip de data la inceput aceasta trebuie sa returneze un rezultat de acel tip de data specificat si trebuie sa aiba macar o data cuvantul RETURN.
-*rusoaica.com
