@@ -1,6 +1,6 @@
-## `Welcome to C#`
+## Welcome to C#
 
-`Tipuri de date uzuale:`
+Tipuri de date uzuale:
  * int - defineste numere intregi (-2147483648/ 2147483648)
  * byte - defineste nr intregi (0-255)
  * float - defineste 7 cifre(32 biti) 
